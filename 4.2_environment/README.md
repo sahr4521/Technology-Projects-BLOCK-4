@@ -109,14 +109,14 @@ Source: International Energy Agency — The Carbon Footprint of Streaming Video.
 ### 3.3 Water awareness (3–5 sentences)
 YouTube depends on data-centre infrastructure that requires electricity and cooling systems. However, YouTube does not publish a separate Water Usage Effectiveness (WUE) figure or detailed water consumption data for its platform in the sources reviewed. This makes it difficult to calculate the exact water footprint of YouTube. The company should provide more detailed information about the water consumption associated with the infrastructure supporting video streaming. Reporting regional water usage and water-stressed locations would help improve transparency and environmental responsibility.
 Source: Alphabet Investor Relations.
----
+
 
 ## 4) Two concrete recommendations (≈150–200 words total)
 -Recommendation 1 — For Microsoft (Data-Centre Operator)
 Microsoft should continue increasing its investment in carbon-free electricity and water-efficient cooling technologies. It should expand direct-to-chip liquid cooling and improve its monitoring of regional water consumption. Microsoft should also publish more detailed information about the electricity emissions and water usage of individual data-centre regions. These improvements would help engineers make environmentally responsible decisions when designing and operating data centres.
 Recommendation 2 — For YouTube (Digital Platform)
 YouTube should introduce carbon-aware scheduling for non-urgent computing activities, such as video processing and background analytics. It should also improve video compression and caching to reduce unnecessary computing and network activity. Additionally, YouTube should publish more detailed environmental information about its platform, including electricity consumption and water-related impacts. These improvements could reduce environmental impacts while maintaining video quality and a positive user experience.
----
+
 
 ## References (numbered list with links)
 Microsoft (2025). Environmental Data Fact Sheet. https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
@@ -136,7 +136,7 @@ Microsoft Data Centres. Measuring Energy and Water Efficiency. https://datacente
 Alphabet Inc. Investor Relations — Financial Statements and Company Information. https://abc.xyz/investor/faqs-and-general-information/
 International Energy Agency. Powering Artificial Intelligence. https://www.iea.org/reports/powering-artificial-intelligence/executive-summary
 International Energy Agency. The Carbon Footprint of Streaming Video.
----
+
 
 ### Formatting hints (delete after drafting)
 - Use short paragraphs, bullets, and tables sparingly for clarity.
