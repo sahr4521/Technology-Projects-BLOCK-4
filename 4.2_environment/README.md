@@ -130,10 +130,12 @@ International Energy Agency. The Carbon Footprint of Streaming Video.
 ---
 
 ## Optional appendix (delete if unused)
-- **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
-- **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
-- **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
-
+Microsoft (2025). Environmental Data Fact Sheet. https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2025-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf
+Microsoft (2026). Environmental Sustainability Report. https://www.microsoft.com/en-us/corporate-responsibility/topics/sustainability/report/
+Microsoft Data Centres. Measuring Energy and Water Efficiency. https://datacenters.microsoft.com/sustainability/efficiency/
+Alphabet Inc. Investor Relations — Financial Statements and Company Information. https://abc.xyz/investor/faqs-and-general-information/
+International Energy Agency. Powering Artificial Intelligence. https://www.iea.org/reports/powering-artificial-intelligence/executive-summary
+International Energy Agency. The Carbon Footprint of Streaming Video.
 ---
 
 ### Formatting hints (delete after drafting)
